@@ -44,8 +44,17 @@ Every LWC bundle consists of three core files:
 
 ## 🎯 What I Learned Today
 
-<img width="1920" height="1020" alt="Screenshot 2026-07-31 152124" src="https://github.com/user-attachments/assets/21e302ae-5fcf-4c7d-a6c8-66bc9c47f3ce" />
-
 1. **One-Way Data Binding:** How LWC automatically tracks property changes in JavaScript and re-renders HTML elements in real time.
 2. **SLDS Grid Layouts:** Utilizing Salesforce Lightning Design System (`slds-grid`, `slds-box`, `slds-card`) to create clean, responsive metric dashboards.
 3. **App Assignment & Deployment:** Deploying source code via SFDX and configuring custom Lightning Apps (`Placement Management`) and Home Pages in the Lightning App Builder.
+
+## Screenshots
+
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 152124" src="https://github.com/user-attachments/assets/21e302ae-5fcf-4c7d-a6c8-66bc9c47f3ce" />
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 135734" src="https://github.com/user-attachments/assets/204959ae-2b89-418a-8fb2-a7c888ee8d2c" />
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 144845" src="https://github.com/user-attachments/assets/8fa8d36e-f883-4be2-95a4-8f910be1d6a5" />
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 150541" src="https://github.com/user-attachments/assets/c812b758-6fa3-442f-9c31-ec0fb877bd52" />
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 151603" src="https://github.com/user-attachments/assets/245b99e7-2433-4607-89bd-1cf58d161b0d" />
+
+
+
